@@ -2,6 +2,24 @@
 
 Features: categorized behavioral question bank, prerecorded spoken questions, 2-minute microphone recording, local Whisper (faster-whisper) transcription, editable transcript, MiniLM sentence embedding rubric scoring, template-based feedback. No cloud API, no GPU, no database, no user transcript persistence.
 
+## Quick Start
+
+If you've already set up the project (see Setup below), run the application with:
+
+**macOS/Linux:**
+```bash
+./start.sh
+```
+
+**Windows:**
+```bash
+start.bat
+```
+
+Then open **http://127.0.0.1:8000** in your browser.
+
+⚠️ **Important:** You must access the application through the web server (http://127.0.0.1:8000), not by opening files directly in your browser. Direct file access will not load CSS or other resources properly.
+
 ## Setup (development machine with internet)
 
 Requires Python 3.10+ and a working microphone. Run from the project root:
@@ -36,3 +54,4 @@ Open http://127.0.0.1:8000 . Microphone access works on localhost in modern brow
 ```bash
 python -m unittest discover -s tests -v
 ```
+
