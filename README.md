@@ -2,6 +2,8 @@
 
 Features: categorized behavioral question bank, prerecorded spoken questions, 2-minute microphone recording, local Whisper (faster-whisper) transcription, editable transcript, MiniLM sentence embedding rubric scoring, template-based feedback. No cloud API, no GPU, no database, no user transcript persistence.
 
+Technical Questions includes a multiple-choice practice quiz for each category. Its questions and answers in `questions/technical-questions.json` are placeholders, not training or certification material; scores and review suggestions are calculated in the browser. Each question's `correct_answer` is a zero-based index into its four `choices`.
+
 ## Quick Start
 
 If you've already set up the project (see Setup below), run the application with:

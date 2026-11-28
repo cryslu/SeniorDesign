@@ -13,6 +13,13 @@ import app
 
 
 class QuestionApiTests(unittest.TestCase):
+    def test_technical_list_route_serves_category_page(self):
+        self.assertTrue(str(app.technical_list().path).endswith("/frontend/technical-list.html"))
+
+    def test_technical_quiz_routes_serve_page_and_question_bank(self):
+        self.assertTrue(str(app.technical_questions_page().path).endswith("/frontend/technical-questions.html"))
+        self.assertTrue(str(app.technical_questions().path).endswith("/questions/technical-questions.json"))
+
     def test_questions_endpoint_returns_question_bank(self):
         questions = app.questions()
 

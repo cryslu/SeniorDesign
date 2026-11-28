@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Technical Questions - Practice</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="navbar-container">
+        <div class="navbar-logo"><a href="/">Interview Prep</a></div>
+        <ul class="navbar-menu">
+          <li><a href="/"><span class="nav-icon nav-icon-mask" style="--icon: url('/static/icons/house.svg')" aria-hidden="true"></span>Home</a></li>
+          <li><a href="/questions-list.html"><span class="nav-icon nav-icon-mask" style="--icon: url('/static/icons/speaking.svg')" aria-hidden="true"></span>Interview Practice</a></li>
+          <li><a href="/technical-list.html" aria-current="page"><span class="nav-icon nav-icon-mask" style="--icon: url('/static/icons/checklist.svg')" aria-hidden="true"></span>Technical Questions</a></li>
+          <li><a href="/"><span class="nav-icon nav-icon-mask" style="--icon: url('/static/icons/questionmark.svg')" aria-hidden="true"></span>Tips &amp; Guides</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <a class="category-link" href="/technical-list.html">Choose a different category</a>
+      <header>
+        <h1 id="categoryName">Technical Questions</h1>
+        <p>These are placeholder questions and answers, not training or certification material.</p>
+      </header>
+
+      <p id="quizStatus" role="status">Loading questions...</p>
+      <section id="quiz" hidden>
+        <label id="progressLabel" for="quizProgress">Progress</label>
+        <progress id="quizProgress" class="quiz-progress" value="0" max="1"></progress>
+        <form id="questionForm" class="panel">
+          <fieldset id="options" class="quiz-options">
+            <legend id="questionText"></legend>
+            <div id="answerChoices"></div>
+          </fieldset>
+          <button id="nextQuestion" type="submit" disabled>Next question</button>
+        </form>
+      </section>
+
+      <section id="results" class="panel" hidden aria-live="polite">
+        <h2>Practice results</h2>
+        <p id="quizScore"></p>
+        <h3>Suggestions for improvement</h3>
+        <ul id="quizSuggestions"></ul>
+      </section>
+    </main>
+    <script src="/static/technical-questions.js" defer></script>
+  </body>
+</html>

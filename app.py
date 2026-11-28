@@ -24,6 +24,15 @@ def home(): return FileResponse(ROOT/'frontend/index.html')
 @app.get('/questions-list.html')
 def questions_list(): return FileResponse(ROOT/'frontend/questions-list.html')
 
+@app.get('/technical-list.html')
+def technical_list(): return FileResponse(ROOT/'frontend/technical-list.html')
+
+@app.get('/technical-questions.html')
+def technical_questions_page(): return FileResponse(ROOT/'frontend/technical-questions.html')
+
+@app.get('/api/technical-questions')
+def technical_questions(): return FileResponse(ROOT/'questions/technical-questions.json', media_type='application/json')
+
 @app.get('/practice.html')
 def practice(): return FileResponse(ROOT/'frontend/practice.html')
 
