@@ -1,8 +1,28 @@
 {
- "R_BEHAVIOR":{"name":"Behavioral interview coaching","criteria":[
-  {"id":"situation","label":"Describes the situation","weight":25,"references":["I explain the specific challenge or situation I faced.","There was a problem at work that needed attention."],"tip":"Describe the situation or challenge so the interviewer understands the context."},
-  {"id":"action","label":"Explains personal actions","weight":40,"references":["I took specific steps to solve the problem.","I communicated with coworkers, organized the work, and helped address the issue."],"tip":"Explain what you personally did, step by step."},
-  {"id":"result","label":"Explains the outcome","weight":35,"references":["I explain what happened as a result of my actions.","The team completed the work and I learned from the experience."],"tip":"Finish by explaining the result or what you learned."}]},
+ "R_BEHAVIOR":{"name":"Behavioral interview coaching","floor":0.15,"ceiling":0.55,"criteria":[
+  {"id":"situation","label":"Describes the situation","weight":25,"references":[
+    "At my job, there was a problem that kept happening and nobody knew why.",
+    "My manager asked me to look into an issue that was affecting our team.",
+    "In a class project, our group was stuck and the assignment felt overwhelming.",
+    "We were behind schedule and the task was confusing at first.",
+    "A customer complaint showed us that something in our process was going wrong."],
+   "tip":"Describe the situation or challenge so the interviewer understands the context."},
+  {"id":"action","label":"Explains personal actions","weight":40,"references":[
+    "I broke the problem into smaller questions so I knew where to start.",
+    "I looked through the records and compared the data to find a pattern.",
+    "I figured out the cause of the problem by checking each step of the process.",
+    "I made a plan, divided up the tasks, and talked with my coworkers.",
+    "I suggested a fix and helped put the change in place.",
+    "I tested one idea at a time until I found what was wrong."],
+   "tip":"Explain what you personally did, step by step."},
+  {"id":"result","label":"Explains the outcome","weight":35,"references":[
+    "After the change, the problem dropped a lot within a few weeks.",
+    "The numbers improved and my manager was happy with the result.",
+    "We finished the project on time and got a good grade.",
+    "The fix saved the team time and the issue stopped happening.",
+    "I learned that breaking a big problem into smaller steps makes it easier to solve.",
+    "From this experience I learned to ask questions and look at the facts before acting."],
+   "tip":"Finish by explaining the result or what you learned."}]},
  "R_CUSTOMER":{"name":"Customer service practice","criteria":[
   {"id":"listen","label":"Listens respectfully","weight":30,"references":["I would listen carefully to the customer and acknowledge the concern."],"tip":"Start by listening to the customer's concern."},
   {"id":"resolve","label":"Offers a solution","weight":45,"references":["I would verify the order and arrange an appropriate correction or replacement."],"tip":"Explain how you would correct the order within workplace policy."},
